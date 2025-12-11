@@ -44,6 +44,7 @@ export const Chat = ({ user }) => {
       const { data } = await axios.get("http://localhost:5001/messages", {
         params: { sender: user.username, receiver },
       });
+      console.log("data", data);
       setMessages(data);
       setCurrentChat(receiver);
     } catch (error) {
